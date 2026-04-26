@@ -111,7 +111,7 @@ function updateTimerDisplay() {
 function formatTime() {
   const m = Math.floor(timerSec / 60);
   const s = timerSec % 60;
-  return m > 0 ? `${m} мин ${s} сек` : `${s} секунд`;
+  return m > 0 ? `${m} min ${s} sec` : `${s} seconds`;
 }
 
 // ── RENDER ─────────────────────────────────────────────────────────
@@ -232,9 +232,9 @@ function checkWin() {
   stopTimer();
   gameOver = true;
 
-  const diff = { easy: 'Лёгкий', medium: 'Средний', hard: 'Сложный', expert: 'Эксперт' };
+  const diff = { easy: 'Easy', medium: 'Medium', hard: 'Hard', expert: 'Expert' };
   document.getElementById('win-message').textContent =
-    `Сложность: ${diff[difficulty]} · Время: ${formatTime()}`;
+    `Difficulty: ${diff[difficulty]} · Time: ${formatTime()}`;
   document.getElementById('win-modal').classList.remove('hidden');
 }
 

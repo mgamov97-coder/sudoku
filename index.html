@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Судоку</title>
+  <title>Sudoku</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="container">
-    <h1>🎯 Судоку</h1>
+    <h1>🎯 Sudoku</h1>
 
     <div class="top-bar">
       <div class="difficulty-group">
-        <button class="diff-btn active" data-diff="easy">Лёгкий</button>
-        <button class="diff-btn" data-diff="medium">Средний</button>
-        <button class="diff-btn" data-diff="hard">Сложный</button>
-        <button class="diff-btn" data-diff="expert">Эксперт</button>
+        <button class="diff-btn active" data-diff="easy">Easy</button>
+        <button class="diff-btn" data-diff="medium">Medium</button>
+        <button class="diff-btn" data-diff="hard">Hard</button>
+        <button class="diff-btn" data-diff="expert">Expert</button>
       </div>
       <div class="timer" id="timer">⏱ 00:00</div>
     </div>
@@ -36,18 +36,18 @@
         <button class="num-btn erase-btn" data-num="0">✕</button>
       </div>
       <div class="action-btns">
-        <button id="hint-btn" class="action-btn hint">💡 Подсказка <span id="hint-count">(3)</span></button>
-        <button id="check-btn" class="action-btn check">✔ Проверить</button>
-        <button id="new-game-btn" class="action-btn new-game">🔄 Новая игра</button>
+        <button id="hint-btn" class="action-btn hint">💡 Hint <span id="hint-count">(3)</span></button>
+        <button id="check-btn" class="action-btn check">✔ Check</button>
+        <button id="new-game-btn" class="action-btn new-game">🔄 New Game</button>
       </div>
     </div>
 
     <div id="win-modal" class="modal hidden">
       <div class="modal-box">
         <div class="win-icon">🏆</div>
-        <h2>Победа!</h2>
+        <h2>You Win!</h2>
         <p id="win-message"></p>
-        <button id="play-again-btn" class="action-btn new-game">Играть снова</button>
+        <button id="play-again-btn" class="action-btn new-game">Play Again</button>
       </div>
     </div>
   </div>
